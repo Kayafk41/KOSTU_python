@@ -1,7 +1,7 @@
 eb=0
 ort=0
 while True:
-    sayi=int(input())
+    sayi=int(input(":"))
     
     if sayi<0:
         print("negatif sayılar işleme alınmaz:")
