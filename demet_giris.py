@@ -1,0 +1,8 @@
+konum= (39.93,32.86)
+turuncu= (255,140,0)
+tek=(7,)
+sayi=(7)
+bos=()
+print(konum)
+print(len(turuncu),len(bos))
+print(type(tek),type(sayi))
